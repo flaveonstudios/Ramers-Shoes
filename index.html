@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramer's Shoes | Quality Footwear in Washington DC</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" onclick="navigateTo('home')">
+                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="4" y="4" width="32" height="32" rx="8" fill="white"/>
+                    <path d="M12 16h16M12 24h16" stroke="black" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                <span>Ramer's</span>
+            </a>
+            <ul class="nav-links">
+                <li><a data-page="home" class="active" onclick="navigateTo('home')">Home</a></li>
+                <li><a data-page="about" onclick="navigateTo('about')">About</a></li>
+                <li><a data-page="hours" onclick="navigateTo('hours')">Hours</a></li>
+                <li><a data-page="contact" onclick="navigateTo('contact')">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="tel:+12022442288" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.75rem;">
+                    <i class="fas fa-phone"></i> Call Us
+                </a>
+                <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a onclick="navigateTo('home'); closeMobileMenu();">Home</a>
+        <a onclick="navigateTo('about'); closeMobileMenu();">About</a>
+        <a onclick="navigateTo('hours'); closeMobileMenu();">Hours</a>
+        <a onclick="navigateTo('contact'); closeMobileMenu();">Contact</a>
+    </div>
+
+    <!-- Marquee Banner -->
+    <div class="marquee-banner">
+        <div class="marquee-content">
+            <div class="marquee-item"><i class="fas fa-store"></i> Washington DC's Trusted Shoe Store Since 1975</div>
+            <div class="marquee-item"><i class="fas fa-shoe-prints"></i> Wide Selection of Quality Footwear</div>
+            <div class="marquee-item"><i class="fas fa-map-marker-alt"></i> Located in Chevy Chase, DC</div>
+            <div class="marquee-item"><i class="fas fa-star"></i> 5-Star Customer Service</div>
+            <div class="marquee-item"><i class="fas fa-exchange-alt"></i> In-Store Exchanges Welcome</div>
+            <div class="marquee-item"><i class="fas fa-store"></i> Washington DC's Trusted Shoe Store Since 1975</div>
+            <div class="marquee-item"><i class="fas fa-shoe-prints"></i> Wide Selection of Quality Footwear</div>
+            <div class="marquee-item"><i class="fas fa-map-marker-alt"></i> Located in Chevy Chase, DC</div>
+            <div class="marquee-item"><i class="fas fa-star"></i> 5-Star Customer Service</div>
+            <div class="marquee-item"><i class="fas fa-exchange-alt"></i> In-Store Exchanges Welcome</div>
+        </div>
+    </div>
+
+    <!-- HOME -->
+    <div id="page-home" class="page-section active">
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-gradient"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge"><i class="fas fa-map-marker-alt"></i> Chevy Chase, Washington DC</div>
+                    <h1 class="hero-title oswald">Quality Shoes.<br><span class="outline-text">Trusted</span> Since 1975.</h1>
+                    <p class="hero-desc">Family-owned shoe store serving Washington DC for decades. Find the perfect fit from our wide selection of premium footwear for men, women, and children.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary" onclick="navigateTo('contact')"><i class="fas fa-store"></i> Visit Our Store</a>
+                        <button class="btn btn-outline" onclick="navigateTo('about')"><i class="fas fa-book-open"></i> Our Story</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div>
+                            <div class="hero-stat-num oswald">50+</div>
+                            <div class="hero-stat-label">Years in Business</div>
+                        </div>
+                        <div>
+                            <div class="hero-stat-num oswald">1000+</div>
+                            <div class="hero-stat-label">Styles In-Store</div>
+                        </div>
+                        <div>
+                            <div class="hero-stat-num oswald">5★</div>
+                            <div class="hero-stat-label">Customer Rating</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80" alt="Hero Shoe" class="hero-shoe-img">
+                    <div class="hero-floating-tag tag-1"><i class="fas fa-map-marker-alt"></i> Chevy Chase, DC</div>
+                    <div class="hero-floating-tag tag-2"><i class="fas fa-star"></i> Est. 1975</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section animate-on-scroll">
+            <div class="section-header">
+                <div class="section-label"><i class="fas fa-layer-group"></i> Our Collection</div>
+                <h2 class="section-title oswald">Footwear for Every Occasion</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" onclick="navigateTo('contact')">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=800&q=80" alt="Men's Shoes" loading="lazy">
+                        <div class="product-card-badge">Men's</div>
+                    </div>
+                    <div class="product-card-info">
+                        <div class="product-card-name"><i class="fas fa-male feature-icon"></i> Men's Shoes</div>
+                        <div style="color:var(--gray); font-size:0.85rem; margin-top:6px;">Dress shoes, loafers, sneakers & more</div>
+                    </div>
+                </div>
+                <div class="product-card" onclick="navigateTo('contact')">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80" alt="Women's Shoes" loading="lazy">
+                        <div class="product-card-badge">Women's</div>
+                    </div>
+                    <div class="product-card-info">
+                        <div class="product-card-name"><i class="fas fa-female feature-icon"></i> Women's Shoes</div>
+                        <div style="color:var(--gray); font-size:0.85rem; margin-top:6px;">Heels, flats, boots & casual styles</div>
+                    </div>
+                </div>
+                <div class="product-card" onclick="navigateTo('contact')">
+                    <div class="product-card-img">
+                        <img src="https://i.pinimg.com/736x/4d/3c/35/4d3c356c91e52ce61f95409f88b9a14f.jpg" alt="Children's Shoes" loading="lazy">
+                        <div class="product-card-badge">Kids</div>
+                    </div>
+                    <div class="product-card-info">
+                        <div class="product-card-name"><i class="fas fa-child feature-icon"></i> Children's Shoes</div>
+                        <div style="color:var(--gray); font-size:0.85rem; margin-top:6px;">Durable, comfortable shoes for kids</div>
+                    </div>
+                </div>
+                <div class="product-card" onclick="navigateTo('contact')">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80" alt="Athletic" loading="lazy">
+                        <div class="product-card-badge">Sport</div>
+                    </div>
+                    <div class="product-card-info">
+                        <div class="product-card-name"><i class="fas fa-running feature-icon"></i> Athletic & Sport</div>
+                        <div style="color:var(--gray); font-size:0.85rem; margin-top:6px;">Running, training & sport footwear</div>
+                    </div>
+                </div>
+                <div class="product-card" onclick="navigateTo('contact')">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=800&q=80" alt="Boots" loading="lazy">
+                        <div class="product-card-badge">Outdoor</div>
+                    </div>
+                    <div class="product-card-info">
+                        <div class="product-card-name"><i class="fas fa-hiking feature-icon"></i> Boots & Outdoor</div>
+                        <div style="color:var(--gray); font-size:0.85rem; margin-top:6px;">Weather-ready boots for every season</div>
+                    </div>
+                </div>
+                <div class="product-card" onclick="navigateTo('contact')">
+                    <div class="product-card-img">
+                        <img src="https://i.pinimg.com/1200x/98/74/60/98746094a08902790e16827b1523259d.jpg" alt="Dress" loading="lazy">
+                        <div class="product-card-badge">Formal</div>
+                    </div>
+                    <div class="product-card-info">
+                        <div class="product-card-name"><i class="fas fa-user-tie feature-icon"></i> Dress & Formal</div>
+                        <div style="color:var(--gray); font-size:0.85rem; margin-top:6px;">Elegant footwear for special occasions</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section animate-on-scroll">
+            <div class="section-header">
+                <div class="section-label">The Ramer's Promise</div>
+                <h2 class="section-title oswald">Why Choose Us?</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-lg"><i class="fas fa-tag"></i></div>
+                    <h3 class="feature-title oswald">Fair Pricing</h3>
+                    <p class="feature-desc">Quality footwear at honest prices. No markups, no gimmicks.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-lg"><i class="fas fa-heart"></i></div>
+                    <h3 class="feature-title oswald">Family Owned</h3>
+                    <p class="feature-desc">Serving DC families since 1975 with personal, caring service.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-lg"><i class="fas fa-ruler-combined"></i></div>
+                    <h3 class="feature-title oswald">Expert Fitting</h3>
+                    <p class="feature-desc">Our staff helps you find the perfect fit every time.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-lg"><i class="fas fa-exchange-alt"></i></div>
+                    <h3 class="feature-title oswald">Easy Exchanges</h3>
+                    <p class="feature-desc">In-store exchanges welcome. Your satisfaction is our priority.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section animate-on-scroll">
+            <div class="section-header">
+                <div class="section-label">Visit Us Today</div>
+                <h2 class="section-title oswald">Trusted Neighborhood Store</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-lg"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3 class="feature-title oswald">Visit Us In-Store</h3>
+                    <p class="feature-desc">3810 Northampton St NW, Washington DC</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-lg"><i class="fas fa-award"></i></div>
+                    <h3 class="feature-title oswald">Trusted Since 1975</h3>
+                    <p class="feature-desc">Decades of experience serving the DC community</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-lg"><i class="fas fa-phone"></i></div>
+                    <h3 class="feature-title oswald">Call Ahead</h3>
+                    <p class="feature-desc">Call +1 (202) 244-2288 before your visit</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section animate-on-scroll">
+            <div class="cta-banner">
+                <h2 class="cta-banner-title oswald">Come Find Your Perfect Pair</h2>
+                <p class="cta-banner-desc">Visit us in Chevy Chase, DC. Our friendly staff is ready to help you find the right shoe.</p>
+                <a href="https://maps.app.goo.gl/ewAg6bHuvMGtBFbX7" target="_blank" class="btn btn-primary"><i class="fas fa-directions"></i> Get Directions</a>
+            </div>
+        </section>
+    </div>
+
+    <!-- ABOUT -->
+    <div id="page-about" class="page-section">
+        <div class="about-container">
+            <div class="about-hero animate-on-scroll">
+                <h1 class="about-hero-title oswald">About Ramer's Shoes</h1>
+                <p class="about-hero-desc">Washington DC's beloved neighborhood shoe store.</p>
+            </div>
+            <div class="about-grid animate-on-scroll">
+                <div class="about-text">
+                    <h3 class="oswald">Our Story</h3>
+                    <p>Ramer's Shoes has been a cornerstone of the Chevy Chase neighborhood in Washington DC since 1975. What started as a small family shop has grown into one of DC's most trusted destinations for quality footwear. For over 50 years, we've been helping families find the perfect pair — from first steps to formal occasions.</p>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80" alt="Store Interior">
+                </div>
+            </div>
+            <div class="about-grid animate-on-scroll" style="direction: ltr; text-align: left;">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80" alt="Shoes Display">
+                </div>
+                <div class="about-text">
+                    <h3 class="oswald">Why Shop With Us?</h3>
+                    <p>We believe buying shoes should be a personal experience. Our knowledgeable staff takes the time to understand your needs and find you the right fit. We carry a curated selection of quality brands for men, women, and children — all under one roof in the heart of DC.</p>
+                </div>
+            </div>
+            <div class="about-values animate-on-scroll">
+                <div class="about-value">
+                    <div class="about-value-num oswald"><i class="fas fa-calendar-alt" style="font-size:1.5rem;"></i> 50+</div>
+                    <div class="about-value-label">Years Open</div>
+                </div>
+                <div class="about-value">
+                    <div class="about-value-num oswald"><i class="fas fa-shoe-prints" style="font-size:1.5rem;"></i> 1000+</div>
+                    <div class="about-value-label">Styles In-Store</div>
+                </div>
+                <div class="about-value">
+                    <div class="about-value-num oswald"><i class="fas fa-star" style="font-size:1.5rem;"></i> 5★</div>
+                    <div class="about-value-label">Google Rating</div>
+                </div>
+                <div class="about-value">
+                    <div class="about-value-num oswald"><i class="fas fa-map-marker-alt" style="font-size:1.5rem;"></i> DC's</div>
+                    <div class="about-value-label">Trusted Store</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HOURS -->
+    <div id="page-hours" class="page-section">
+        <div class="section" style="max-width: 800px; text-align: center;">
+            <div class="section-header animate-on-scroll">
+                <div class="section-label"><i class="fas fa-clock"></i> Business Hours</div>
+                <h2 class="section-title oswald">Store Hours</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="feature-card animate-on-scroll" style="max-width: 400px; margin: 0 auto 30px; text-align: center;">
+                <div class="feature-icon-lg"><i class="fas fa-clock"></i></div>
+                <div style="font-size: 1.1rem; line-height: 2; color: var(--light-gray);">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;"><span>Monday - Friday</span> <span style="font-weight:600; color:var(--white);">9:30 AM – 6:00 PM</span></div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;"><span>Saturday</span> <span style="font-weight:600; color:var(--white);">9:30 AM – 5:30 PM</span></div>
+                    <div style="display: flex; justify-content: space-between;"><span>Sunday</span> <span style="font-weight:600; color:var(--red);">Closed</span></div>
+                </div>
+            </div>
+            <div class="cta-banner animate-on-scroll" style="padding: 40px 20px;">
+                <h3 class="cta-banner-title oswald" style="font-size: 1.5rem;">Visit Us Today</h3>
+                <p class="cta-banner-desc" style="margin-bottom: 20px;">3810 Northampton St NW, Washington, DC 20015</p>
+                <a href="https://maps.app.goo.gl/ewAg6bHuvMGtBFbX7" target="_blank" class="btn btn-primary"><i class="fas fa-directions"></i> Get Directions</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div id="page-contact" class="page-section">
+        <div class="contact-container">
+            <div class="contact-hero animate-on-scroll">
+                <h1 class="oswald">Get In Touch</h1>
+                <p>Have a question? Visit us in Chevy Chase, DC or reach out online.</p>
+            </div>
+            
+            <div class="animate-on-scroll" style="width: 100%; margin-bottom: 40px;">
+                <iframe src="https://maps.google.com/maps?q=3810+Northampton+St+NW,+Washington,+DC+20015&output=embed" width="100%" height="400" style="border:0; border-radius:12px; filter: grayscale(20%) contrast(1.05);" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+
+            <div class="contact-grid">
+                <a href="https://www.facebook.com/ramersshoes" target="_blank" class="contact-card animate-on-scroll">
+                    <div class="contact-card-icon fab fa-facebook-f" style="background: linear-gradient(135deg, #1877F2, #0d5dbf);"></div>
+                    <h3 class="contact-card-title oswald">Follow Us on Facebook</h3>
+                    <p class="contact-card-desc">Stay updated on new arrivals, store news, and community events.</p>
+                    <div class="contact-card-btn" style="background: #1877F2; color: white;">
+                        <i class="fab fa-facebook-f"></i> Visit Facebook Page
+                    </div>
+                </a>
+
+                <a href="tel:+12022442288" class="contact-card animate-on-scroll">
+                    <div class="contact-card-icon fas fa-phone" style="background: linear-gradient(135deg, #22c55e, #16a34a);"></div>
+                    <h3 class="contact-card-title oswald">Call Us</h3>
+                    <p class="contact-card-desc">Give us a call to check stock, hours, or anything else. We're happy to help!</p>
+                    <div class="contact-card-btn" style="background: linear-gradient(135deg, #22c55e, #16a34a); color: white;">
+                        <i class="fas fa-phone"></i> +1 (202) 244-2288
+                    </div>
+                </a>
+
+                <a href="https://maps.app.goo.gl/ewAg6bHuvMGtBFbX7" target="_blank" class="contact-card animate-on-scroll">
+                    <div class="contact-card-icon fas fa-map-marker-alt" style="background: linear-gradient(135deg, #ef4444, #dc2626);"></div>
+                    <h3 class="contact-card-title oswald">Visit Our Store</h3>
+                    <p class="contact-card-desc">3810 Northampton St NW, Washington, DC 20015. Come see us in Chevy Chase!</p>
+                    <div class="contact-card-btn" style="background: linear-gradient(135deg, #ef4444, #dc2626); color: white;">
+                        <i class="fas fa-directions"></i> Get Directions
+                    </div>
+                </a>
+
+                <div class="contact-card animate-on-scroll">
+                    <div class="contact-card-icon fas fa-clock" style="background: rgba(255,255,255,0.1); color: white;"></div>
+                    <h3 class="contact-card-title oswald">Store Hours</h3>
+                    <p class="contact-card-desc">
+                        Mon–Fri: 9:30 AM – 6:00 PM<br>
+                        Saturday: 9:30 AM – 5:30 PM<br>
+                        Sunday: Closed
+                    </p>
+                    <button id="hoursStatusBtn" class="contact-card-hours-btn">
+                        <i class="fas fa-circle" style="font-size:0.5rem"></i> Open Today
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand-name oswald">Ramer's Shoes</div>
+                    <p class="footer-brand-desc">Washington DC's trusted neighborhood shoe store since 1975. Quality footwear for men, women, and children in the heart of Chevy Chase.</p>
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/ramersshoes" target="_blank" class="footer-social-link"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer-col-title oswald">Quick Links</div>
+                    <ul class="footer-links">
+                        <li><a onclick="navigateTo('home')">Home</a></li>
+                        <li><a onclick="navigateTo('about')">About</a></li>
+                        <li><a onclick="navigateTo('hours')">Hours</a></li>
+                        <li><a onclick="navigateTo('contact')">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-col-title oswald">Contact Info</div>
+                    <ul class="footer-links">
+                        <li style="display:flex; align-items:center; gap:8px;"><i class="fas fa-map-marker-alt"></i> 3810 Northampton St NW, Washington, DC 20015</li>
+                        <li style="display:flex; align-items:center; gap:8px;"><i class="fas fa-phone"></i> +1 (202) 244-2288</li>
+                        <li style="display:flex; align-items:center; gap:8px;"><i class="fas fa-clock"></i> Mon–Fri: 9:30 AM–6 PM | Sat: 9:30 AM–5:30 PM</li>
+                        <li style="display:flex; align-items:center; gap:8px;"><i class="fas fa-clock"></i> Sun: Closed</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Ramer's Shoes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <div class="toast" id="toast">
+        <div class="toast-icon"><i class="fas fa-check"></i></div>
+        <span class="toast-text" id="toastText">Action completed</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
